@@ -1,14 +1,14 @@
 <div align="center">
 
-# 🏆 Sports Week Results
+#  Sports Week Results
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-257de0) ![Pandas](https://img.shields.io/badge/Pandas-data%20analysis-6a4ce2) ![HTML](https://img.shields.io/badge/HTML-report-f47230)
 
-### 🌐 [Open the live HTML report](https://zobia-riaz.github.io/Sports-Week-Results/) · 📄 [PDF report](sports_week_report.pdf)
+###  [Open the live HTML report](https://zobia-riaz.github.io/Sports-Week-Results/) · 📄 [PDF report](sports_week_report.pdf)
 
 </div>
 
-## 🎓 Student details
+##  Student details
 
 | | |
 |---|---|
