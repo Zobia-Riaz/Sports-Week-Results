@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-257de0) ![Pandas](https://img.shields.io/badge/Pandas-data%20analysis-6a4ce2) ![HTML](https://img.shields.io/badge/HTML-report-f47230)
 
-### 🌐 [Open the live HTML report](https://zobia-riaz.github.io/Sports-Week-Results/)
+### 🌐 [Open the live HTML report](https://zobia-riaz.github.io/Sports-Week-Results/) · 📄 [PDF report](sports_week_report.pdf)
 
 </div>
 
@@ -57,7 +57,7 @@ Mathematics 6, Data Science 3 and Cyber Security 1.
 
 ## Requirements
 
-Python 3.9 or newer and Pandas 2.0 or newer.
+Python 3.9 or newer, Pandas 2.0 or newer and ReportLab 4.0 or newer.
 
 ## How to run
 
@@ -82,6 +82,8 @@ To analyse another file with the same columns: `python sports_week_analysis.py m
 | `events_per_department.csv` | Question 3 |
 | `html_report.py` | Builds the web page |
 | `index.html` | The HTML report |
+| `pdf_report.py` | Builds the PDF |
+| `sports_week_report.pdf` | The PDF report |
 
 ## Data rules
 

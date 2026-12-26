@@ -58,7 +58,7 @@ def build_report(path, data, standings, scorers, events):
 <title>Sports Week Results</title><style>{STYLE}</style></head><body>
 <header><h1>🏆 Sports Week Results</h1>
 <p>Python and Pandas project · University of Malakand</p>
-<p><a href="{REPOSITORY}">View the source code on GitHub</a></p></header>
+<p><a href="sports_week_report.pdf">Download the PDF report</a> · <a href="{REPOSITORY}">View the source code on GitHub</a></p></header>
 <main>
 <section><h2>Student details</h2><div class="grid">{details}</div></section>
 <section><h2>Summary</h2><div class="grid">{summary}</div></section>

@@ -12,6 +12,7 @@ from pathlib import Path
 import pandas as pd
 
 from html_report import build_report
+from pdf_report import build_pdf
 
 # ---------- Settings (variables, a list and a dictionary) ----------
 FOLDER = Path(__file__).parent
@@ -205,6 +206,8 @@ def main():
     save_csv(events, "events_per_department.csv")
     build_report(FOLDER / "index.html", data, standings, scorers, events)
     print("Saved index.html")
+    build_pdf(FOLDER / "sports_week_report.pdf", data, standings, scorers, events)
+    print("Saved sports_week_report.pdf")
 
     search_menu(data)
 
