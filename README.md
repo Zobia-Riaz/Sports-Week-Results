@@ -33,18 +33,18 @@ A beginner-friendly Python and Pandas project that analyses the results of a uni
 
 | Rank | Department | Points | 1st places |
 |---|---|---|---|
-| 1 | English | 74 | 4 |
-| 2 | Information Technology | 68 | 4 |
-| 3 | Mathematics | 60 | 3 |
-| 4 | Computer Science | 56 | 2 |
-| 5 | Data Science | 36 | 2 |
+| 1 | Data Science | 130 | 10 |
+| 2 | Mathematics | 50 | 2 |
+| 3 | English | 44 | 1 |
+| 4 | Computer Science | 38 | 1 |
+| 5 | Information Technology | 32 | 1 |
 | 6 | Cyber Security | 6 | 0 |
 
 **Top scorer:** there is no single winner. 15 players are tied on 10 points, because each player
 appears in only one event. All of them are listed in `top_scorers.csv`.
 
-**Events per department:** Computer Science, English and Information Technology played 7 each,
-Mathematics 6, Data Science 3 and Cyber Security 1.
+**Events per department:** Data Science played 7, Computer Science, English and Mathematics 5 each,
+Information Technology 4 and Cyber Security 1.
 
 ## Features
 

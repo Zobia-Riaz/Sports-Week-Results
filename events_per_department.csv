@@ -1,7 +1,7 @@
 department,number_of_events,events
-Computer Science,7,"100m Race, Badminton, Cricket, Football, Long Jump, Table Tennis, Volleyball"
-English,7,"100m Race, Badminton, Cricket, Football, Long Jump, Table Tennis, Volleyball"
-Information Technology,7,"100m Race, Badminton, Cricket, Football, Long Jump, Table Tennis, Volleyball"
-Mathematics,6,"100m Race, Badminton, Cricket, Football, Table Tennis, Volleyball"
-Data Science,3,"Cricket, Table Tennis, Volleyball"
+Data Science,7,"100m Race, Badminton, Cricket, Football, Long Jump, Table Tennis, Volleyball"
+Computer Science,5,"Badminton, Cricket, Football, Long Jump, Table Tennis"
+English,5,"Badminton, Cricket, Football, Long Jump, Volleyball"
+Mathematics,5,"100m Race, Cricket, Football, Table Tennis, Volleyball"
+Information Technology,4,"100m Race, Badminton, Football, Long Jump"
 Cyber Security,1,Long Jump
