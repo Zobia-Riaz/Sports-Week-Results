@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports Week Results</title><style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f4f6fb;color:#1c2333}
+header{background:#14213d;color:#fff;padding:36px 16px;text-align:center}
+header h1{margin:0 0 6px} header a{color:#ffd166}
+main{max-width:980px;margin:auto;padding:16px}
+section{background:#fff;border-radius:12px;padding:20px;margin-bottom:16px;box-shadow:0 1px 4px #0001}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.card{background:#eef3fc;border-radius:10px;padding:14px} .card b{display:block;font-size:1.25rem}
+.row{display:grid;grid-template-columns:minmax(110px,190px) 1fr 40px;gap:8px;align-items:center;margin:8px 0}
+.bar{background:#257de0;height:18px;border-radius:4px}
+.wrap{overflow-x:auto} table{border-collapse:collapse;width:100%}
+th,td{padding:8px 10px;border-bottom:1px solid #e6e9f0;text-align:left} th{background:#eef3fc}
+footer{text-align:center;color:#667;padding:20px}
+</style></head><body>
+<header><h1>🏆 Sports Week Results</h1>
+<p>Python and Pandas project · University of Malakand</p>
+<p><a href="https://github.com/Zobia-Riaz/Sports-Week-Results">View the source code on GitHub</a></p></header>
+<main>
+<section><h2>Student details</h2><div class="grid"><div class="card">Name<b>Zobia Riaz</b></div><div class="card">Roll No<b>24</b></div><div class="card">Department<b>Data Science</b></div><div class="card">Semester<b>5th</b></div><div class="card">University<b>University of Malakand</b></div><div class="card">Instructor<b>Mr Adnan Bacha</b></div></div></section>
+<section><h2>Summary</h2><div class="grid"><div class="card">Results recorded<b>36</b></div><div class="card">Departments<b>6</b></div><div class="card">Events<b>7</b></div><div class="card">Leading department<b>English</b></div></div></section>
+<section><h2>1. Department standings</h2>
+<div class="row"><span>English</span><div><div class="bar" style="width:100.0%"></div></div><b>74</b></div><div class="row"><span>Information Technology</span><div><div class="bar" style="width:91.9%"></div></div><b>68</b></div><div class="row"><span>Mathematics</span><div><div class="bar" style="width:81.1%"></div></div><b>60</b></div><div class="row"><span>Computer Science</span><div><div class="bar" style="width:75.7%"></div></div><b>56</b></div><div class="row"><span>Data Science</span><div><div class="bar" style="width:48.6%"></div></div><b>36</b></div><div class="row"><span>Cyber Security</span><div><div class="bar" style="width:8.1%"></div></div><b>6</b></div><div class="wrap"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Rank</th>
+      <th>Department</th>
+      <th>Total Points</th>
+      <th>Average Points</th>
+      <th>Entries</th>
+      <th>First Places</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>English</td>
+      <td>74</td>
+      <td>8.22</td>
+      <td>9</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Information Technology</td>
+      <td>68</td>
+      <td>8.50</td>
+      <td>8</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Mathematics</td>
+      <td>60</td>
+      <td>8.57</td>
+      <td>7</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Computer Science</td>
+      <td>56</td>
+      <td>8.00</td>
+      <td>7</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Data Science</td>
+      <td>36</td>
+      <td>9.00</td>
+      <td>4</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Cyber Security</td>
+      <td>6</td>
+      <td>6.00</td>
+      <td>1</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div></section>
+<section><h2>2. Top scorer</h2>
+<p><b>15</b> player(s) share the highest score of <b>10</b> points.</p>
+<div class="wrap"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Player</th>
+      <th>Department</th>
+      <th>Total Points</th>
+      <th>Events Played</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Maryam Noor</td>
+      <td>Computer Science</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Sara Noor</td>
+      <td>Computer Science</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Ali Khan</td>
+      <td>Data Science</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Zoya Ahmad</td>
+      <td>Data Science</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Danish Ali</td>
+      <td>English</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Fahad Noor</td>
+      <td>English</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Yasir Ali</td>
+      <td>English</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Zainab Noor</td>
+      <td>English</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Ahmed Raza</td>
+      <td>Information Technology</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Sana Malik</td>
+      <td>Information Technology</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Shayan Ahmad</td>
+      <td>Information Technology</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Talha Ahmad</td>
+      <td>Information Technology</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Bilal Ahmad</td>
+      <td>Mathematics</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Eman Shah</td>
+      <td>Mathematics</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Omar Farooq</td>
+      <td>Mathematics</td>
+      <td>10</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table></div></section>
+<section><h2>3. Events per department</h2>
+<div class="row"><span>Computer Science</span><div><div class="bar" style="width:100.0%"></div></div><b>7</b></div><div class="row"><span>English</span><div><div class="bar" style="width:100.0%"></div></div><b>7</b></div><div class="row"><span>Information Technology</span><div><div class="bar" style="width:100.0%"></div></div><b>7</b></div><div class="row"><span>Mathematics</span><div><div class="bar" style="width:85.7%"></div></div><b>6</b></div><div class="row"><span>Data Science</span><div><div class="bar" style="width:42.9%"></div></div><b>3</b></div><div class="row"><span>Cyber Security</span><div><div class="bar" style="width:14.3%"></div></div><b>1</b></div><div class="wrap"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Department</th>
+      <th>Number Of Events</th>
+      <th>Events</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Computer Science</td>
+      <td>7</td>
+      <td>100m Race, Badminton, Cricket, Football, Long Jump, Table Tennis, Volleyball</td>
+    </tr>
+    <tr>
+      <td>English</td>
+      <td>7</td>
+      <td>100m Race, Badminton, Cricket, Football, Long Jump, Table Tennis, Volleyball</td>
+    </tr>
+    <tr>
+      <td>Information Technology</td>
+      <td>7</td>
+      <td>100m Race, Badminton, Cricket, Football, Long Jump, Table Tennis, Volleyball</td>
+    </tr>
+    <tr>
+      <td>Mathematics</td>
+      <td>6</td>
+      <td>100m Race, Badminton, Cricket, Football, Table Tennis, Volleyball</td>
+    </tr>
+    <tr>
+      <td>Data Science</td>
+      <td>3</td>
+      <td>Cricket, Table Tennis, Volleyball</td>
+    </tr>
+    <tr>
+      <td>Cyber Security</td>
+      <td>1</td>
+      <td>Long Jump</td>
+    </tr>
+  </tbody>
+</table></div></section>
+<section><h2>All cleaned results</h2><div class="wrap"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Event</th>
+      <th>Player</th>
+      <th>Department</th>
+      <th>Position</th>
+      <th>Points</th>
+      <th>Performance Category</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cricket</td>
+      <td>Ali Khan</td>
+      <td>Data Science</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Football</td>
+      <td>Ahmed Raza</td>
+      <td>Information Technology</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Badminton</td>
+      <td>Sara Noor</td>
+      <td>Computer Science</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Volleyball</td>
+      <td>Hamza Ali</td>
+      <td>Data Science</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Table Tennis</td>
+      <td>Ayesha Khan</td>
+      <td>Data Science</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>100m Race</td>
+      <td>Bilal Ahmad</td>
+      <td>Mathematics</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Long Jump</td>
+      <td>Zainab Noor</td>
+      <td>English</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Cricket</td>
+      <td>Usman Shah</td>
+      <td>Mathematics</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Football</td>
+      <td>Fatima Ali</td>
+      <td>Computer Science</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Badminton</td>
+      <td>Hassan Khan</td>
+      <td>Information Technology</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>Volleyball</td>
+      <td>Maryam Noor</td>
+      <td>Computer Science</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Table Tennis</td>
+      <td>Danish Ali</td>
+      <td>English</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>100m Race</td>
+      <td>Iqra Ahmad</td>
+      <td>Information Technology</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Long Jump</td>
+      <td>Saad Khan</td>
+      <td>Cyber Security</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>Cricket</td>
+      <td>Hira Shah</td>
+      <td>English</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>Football</td>
+      <td>Omar Farooq</td>
+      <td>Mathematics</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Badminton</td>
+      <td>Noor Fatima</td>
+      <td>English</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Volleyball</td>
+      <td>Talha Ahmad</td>
+      <td>Information Technology</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Table Tennis</td>
+      <td>Musa Khan</td>
+      <td>Computer Science</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>100m Race</td>
+      <td>Laiba Noor</td>
+      <td>Computer Science</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Long Jump</td>
+      <td>Rehan Ali</td>
+      <td>Information Technology</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Cricket</td>
+      <td>Sana Malik</td>
+      <td>Information Technology</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Football</td>
+      <td>Kashif Ahmad</td>
+      <td>English</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>Badminton</td>
+      <td>Eman Shah</td>
+      <td>Mathematics</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Volleyball</td>
+      <td>Arham Khan</td>
+      <td>English</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Table Tennis</td>
+      <td>Maham Ali</td>
+      <td>Mathematics</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>100m Race</td>
+      <td>Fahad Noor</td>
+      <td>English</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Long Jump</td>
+      <td>Rida Ahmad</td>
+      <td>Computer Science</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>Cricket</td>
+      <td>Adeel Shah</td>
+      <td>Computer Science</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Football</td>
+      <td>Mehwish Khan</td>
+      <td>Information Technology</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>Badminton</td>
+      <td>Yasir Ali</td>
+      <td>English</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>Volleyball</td>
+      <td>Anaya Noor</td>
+      <td>Mathematics</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>Table Tennis</td>
+      <td>Shayan Ahmad</td>
+      <td>Information Technology</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+    <tr>
+      <td>100m Race</td>
+      <td>Mina Khan</td>
+      <td>Mathematics</td>
+      <td>2</td>
+      <td>8</td>
+      <td>Runner-up</td>
+    </tr>
+    <tr>
+      <td>Long Jump</td>
+      <td>Waqas Ali</td>
+      <td>English</td>
+      <td>3</td>
+      <td>6</td>
+      <td>Third Place</td>
+    </tr>
+    <tr>
+      <td>Cricket</td>
+      <td>Zoya Ahmad</td>
+      <td>Data Science</td>
+      <td>1</td>
+      <td>10</td>
+      <td>Winner</td>
+    </tr>
+  </tbody>
+</table></div></section>
+</main><footer>Zobia Riaz · Roll No 24 · BS Data Science, 5th Semester</footer></body></html>
